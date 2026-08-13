@@ -5,32 +5,40 @@ __pycache__/
 .eggs/
 build/
 dist/
-*.pyc
 *.pyo
 *.pyd
+.coverage
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
 
 # Virtual environments
 .venv/
 venv/
 env/
 
-# Jupyter
+# Jupyter / notebooks
 .ipynb_checkpoints/
-*.ipynb_checkpoints
+*/.ipynb_checkpoints/*
 
-# Generated artifacts (models, plots, reports)
+# Model artifacts (generated)
 models/*.joblib
 models/*.pkl
-*.joblib
-*.pkl
-*.h5
-*.pt
-*.onnx
+models/*.h5
+models/*.pt
+models/*.onnx
+models/all_models_metrics.json
+
+# Generated plots (keep the .gitkeep placeholder)
 models/plots/*.png
 models/plots/*.jpg
 models/plots/*.html
-reports/*.html
-reports/*.png
+!models/plots/.gitkeep
+
+# Generated reports
+reports/*
+!reports/.gitkeep
 
 # Streamlit
 .streamlit/
